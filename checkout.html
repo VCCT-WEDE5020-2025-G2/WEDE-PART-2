@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Busty Nutz</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="checkout-header">
+        <div class="container">
+            <div class="checkout-header-content">
+                <div class="logo">
+                    <i data-lucide="zap" class="logo-icon"></i>
+                    <a href="index.html" class="logo-text">Busty Nutz</a>
+                </div>
+                <div class="secure-badge">
+                    <i data-lucide="shield"></i>
+                    <span>Secure Checkout</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Progress Steps -->
+    <div class="progress-section">
+        <div class="container">
+            <div class="progress-steps">
+                <div class="progress-step active" data-step="1">
+                    <div class="step-icon">
+                        <i data-lucide="truck"></i>
+                    </div>
+                    <span class="step-title">Shipping</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="2">
+                    <div class="step-icon">
+                        <i data-lucide="credit-card"></i>
+                    </div>
+                    <span class="step-title">Payment</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="3">
+                    <div class="step-icon">
+                        <i data-lucide="check"></i>
+                    </div>
+                    <span class="step-title">Review</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Content -->
+    <div class="checkout-page">
+        <div class="container">
+            <div class="checkout-layout">
+                <!-- Checkout Form -->
+                <div class="checkout-form-section">
+                    <form id="checkout-form" class="checkout-form">
+                        <!-- Step 1: Shipping Information -->
+                        <div id="step-1" class="checkout-step active">
+                            <div class="step-card">
+                                <div class="step-header">
+                                    <i data-lucide="truck"></i>
+                                    <h3>Shipping Information</h3>
+                                </div>
+                                <div class="step-content">
+                                    <div class="form-group">
+                                        <label for="email">Email Address</label>
+                                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                                    </div>
+                                    
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="firstName">First Name</label>
+                                            <input type="text" id="firstName" name="firstName" required placeholder="John">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="lastName">Last Name</label>
+                                            <input type="text" id="lastName" name="lastName" required placeholder="Doe">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="address">Street Address</label>
+                                        <input type="text" id="address" name="address" required placeholder="123 Main Street">
+                                    </div>
+                                    
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="city">City</label>
+                                            <input type="text" id="city" name="city" required placeholder="New York">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="state">State</label>
+                                            <input type="text" id="state" name="state" required placeholder="NY">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="zipCode">ZIP Code</label>
+                                            <input type="text" id="zipCode" name="zipCode" required placeholder="10001">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="phone">Phone Number</label>
+                                        <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Payment Information -->
+                        <div id="step-2" class="checkout-step">
+                            <div class="step-card">
+                                <div class="step-header">
+                                    <i data-lucide="credit-card"></i>
+                                    <h3>Payment Information</h3>
+                                </div>
+                                <div class="step-content">
+                                    <div class="payment-methods">
+                                        <div class="payment-method">
+                                            <input type="radio" id="card" name="paymentMethod" value="card" checked>
+                                            <label for="card">Credit/Debit Card</label>
+                                        </div>
+                                        <div class="payment-method">
+                                            <input type="radio" id="paypal" name="paymentMethod" value="paypal">
+                                            <label for="paypal">PayPal</label>
+                                        </div>
+                                    </div>
+                                    
+                                    <div id="card-details" class="card-details">
+                                        <div class="form-group">
+                                            <label for="cardNumber">Card Number</label>
+                                            <input type="text" id="cardNumber" name="cardNumber" required placeholder="1234 5678 9012 3456">
+                                        </div>
+                                        
+                                        <div class="form-row">
+                                            <div class="form-group form-group-2">
+                                                <label for="expiryDate">Expiry Date</label>
+                                                <input type="text" id="expiryDate" name="expiryDate" required placeholder="MM/YY">
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="cvv">CVV</label>
+                                                <input type="text" id="cvv" name="cvv" required placeholder="123">
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label for="nameOnCard">Name on Card</label>
+                                            <input type="text" id="nameOnCard" name="nameOnCard" required placeholder="John Doe">
+                                        </div>
+                                        
+                                        <div class="checkbox-group">
+                                            <input type="checkbox" id="sameAsShipping" name="sameAsShipping" checked>
+                                            <label for="sameAsShipping">Billing address same as shipping</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Order Review -->
+                        <div id="step-3" class="checkout-step">
+                            <div class="step-card">
+                                <div class="step-header">
+                                    <i data-lucide="check"></i>
+                                    <h3>Review Your Order</h3>
+                                </div>
+                                <div class="step-content">
+                                    <div class="review-section">
+                                        <h4>Shipping Address</h4>
+                                        <div id="shipping-review" class="review-content">
+                                            <!-- Shipping info will be populated here -->
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="review-separator"></div>
+                                    
+                                    <div class="review-section">
+                                        <h4>Payment Method</h4>
+                                        <div id="payment-review" class="review-content">
+                                            <!-- Payment info will be populated here -->
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="review-separator"></div>
+                                    
+                                    <div class="review-section">
+                                        <h4>Order Items</h4>
+                                        <div id="items-review" class="review-items">
+                                            <!-- Order items will be populated here -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Navigation Buttons -->
+                        <div class="checkout-navigation">
+                            <button type="button" id="back-btn" class="btn btn-outline" onclick="previousStep()">
+                                <i data-lucide="arrow-left"></i>
+                                <span id="back-text">Back to Cart</span>
+                            </button>
+                            <button type="button" id="continue-btn" class="btn btn-primary" onclick="nextStep()">
+                                <span id="continue-text">Continue</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="checkout-summary-section">
+                    <div class="checkout-summary-card">
+                        <h3 class="summary-title">Order Summary</h3>
+                        <div class="summary-items" id="checkout-items">
+                            <!-- Items will be populated here -->
+                        </div>
+                        
+                        <div class="summary-separator"></div>
+                        
+                        <div class="summary-totals">
+                            <div class="summary-line">
+                                <span>Subtotal</span>
+                                <span id="checkout-subtotal">$0.00</span>
+                            </div>
+                            <div class="summary-line">
+                                <span>Shipping</span>
+                                <span class="shipping-free">Free</span>
+                            </div>
+                            <div class="summary-line">
+                                <span>Tax</span>
+                                <span id="checkout-tax">$0.00</span>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-separator"></div>
+                        
+                        <div class="summary-total">
+                            <span>Total</span>
+                            <span id="checkout-total">$0.00</span>
+                        </div>
+                        
+                        <div class="checkout-security">
+                            <div class="security-badge">
+                                <i data-lucide="shield"></i>
+                                <span>Secure 256-bit SSL encryption</span>
+                            </div>
+                            <div class="security-info">Free shipping on all orders</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="checkout.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>

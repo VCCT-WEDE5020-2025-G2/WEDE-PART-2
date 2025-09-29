@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Busty Nutz Energy Drinks</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i data-lucide="zap" class="logo-icon"></i>
+                    <span class="logo-text">Busty Nutz</span>
+                </div>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="products.html" class="nav-link active">Products</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="auth-btn" onclick="window.location.href='login.html'">Login</button>
+                    <button class="cart-btn" onclick="window.location.href='cart.html'">
+                        <i data-lucide="shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="container breadcrumb">
+        <a href="index.html" class="breadcrumb-link">Home</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current">Products</span>
+    </div>
+
+    <!-- Page Header -->
+    <section class="products-header">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="page-title">Our Energy Drink Collection</h1>
+                <p class="page-description">
+                    Discover the perfect energy drink for every moment. From pre-workout power to focused productivity, we've got the fuel you need to conquer your day.
+                </p>
+            </div>
+
+            <!-- Filter Badges -->
+            <div class="filter-badges">
+                <button class="filter-badge active" data-filter="all">All Products</button>
+                <button class="filter-badge" data-filter="best-seller">Best Sellers</button>
+                <button class="filter-badge" data-filter="pre-workout">Pre-Workout</button>
+                <button class="filter-badge" data-filter="sugar-free">Sugar-Free</button>
+                <button class="filter-badge" data-filter="focus">Focus</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+
+            <!-- Bundle Offer -->
+            <div class="bundle-offer">
+                <div class="bundle-card">
+                    <h3 class="bundle-title">Mix & Match Bundle</h3>
+                    <p class="bundle-description">
+                        Choose any 12 cans and save 20%! Perfect for trying different flavors or stocking up on your favorites.
+                    </p>
+                    <div class="bundle-pricing">
+                        <span class="bundle-price">$29.99</span>
+                        <span class="bundle-original-price">$37.49</span>
+                        <span class="bundle-savings">Save $7.50</span>
+                    </div>
+                    <button class="btn btn-primary bundle-btn">
+                        <i data-lucide="shopping-cart"></i>
+                        Create Your Bundle
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i data-lucide="zap"></i>
+                        <span>Busty Nutz</span>
+                    </div>
+                    <p class="footer-description">Premium energy drinks for champions.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html">Original</a></li>
+                        <li><a href="products.html">Sugar-Free</a></li>
+                        <li><a href="products.html">Pre-Workout</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Busty Nutz. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="products.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
